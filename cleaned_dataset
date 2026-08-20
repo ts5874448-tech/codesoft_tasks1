@@ -1,0 +1,25 @@
+Employee_ID,Name,Email,Age,Gender,City,Salary,Join_Date
+101,Rahul Sharma,rahul@gmail.com,25.0,Male,Delhi,50000.0,2025-01-10
+102,Priya Singh,priya@gmail.com,28.0,Female,Mumbai,62000.0,2025-01-12
+103,Amit Kumar,amit@gmail.com,24.0,Male,Delhi,48000.0,2025-01-15
+104,Neha Verma,neha@gmail.com,27.0,Female,Bangalore,55000.0,2025-01-18
+105,Rohan Gupta,rohan@gmail.com,26.5,Male,Mumbai,59000.0,2025-01-20
+106,Sneha Patel,sneha@gmail.com,26.0,Female,Ahmedabad,57000.0,2025-01-22
+107,Vikas Mehta,vikas@gmail.com,30.0,Male,Delhi,57000.0,2025-01-25
+108,Anjali Rao,anjali@gmail.com,23.0,Female,Pune,47000.0,2025-01-28
+109,Karan Shah,karan@gmail.com,29.0,Male,Mumbai,68000.0,2025-02-01
+110,Pooja Joshi,pooja@gmail.com,31.0,Female,Jaipur,72000.0,2025-02-03
+111,Arjun Malhotra,arjun@gmail.com,22.0,Male,Delhi,42000.0,2025-02-05
+112,Simran Kaur,simran@gmail.com,27.0,Female,Chandigarh,61000.0,2025-02-07
+113,Manish Yadav,manish@gmail.com,26.0,Male,Lucknow,52000.0,2025-02-10
+114,Kavita Nair,kavita@gmail.com,29.0,Female,Kochi,65000.0,2025-02-12
+115,Suresh Iyer,suresh@gmail.com,32.0,Male,Chennai,75000.0,2025-02-15
+116,Divya Menon,divya@gmail.com,24.0,Female,Kochi,51000.0,2025-02-18
+117,Nitin Bansal,nitin@gmail.com,28.0,Male,Delhi,57000.0,2025-02-20
+118,Meera Kapoor,meera@gmail.com,25.0,Female,Mumbai,60000.0,2025-02-22
+119,Aditya Jain,aditya@gmail.com,30.0,Male,Pune,69000.0,2025-02-25
+120,Isha Agarwal,isha@gmail.com,23.0,Female,Jaipur,49000.0,2025-02-27
+121,Mohit Saini,not_provided@example.com,27.0,Male,Delhi,56000.0,2025-03-01
+122,Tanya Das,tanya@gmail.com,26.0,Female,Kolkata,58000.0,2025-03-03
+123,Ravi Kumar,ravi@gmail.com,26.5,Male,Delhi,54000.0,2025-03-05
+124,Nisha Roy,nisha@gmail.com,25.0,Female,Kolkata,57000.0,2025-03-07
